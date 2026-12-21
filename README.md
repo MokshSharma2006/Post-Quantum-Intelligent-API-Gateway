@@ -3,7 +3,7 @@
 A modular cybersecurity capstone project that combines **post-quantum
 cryptography, API gateway security, rate limiting, deterministic payload
 inspection, AI-based anomaly detection, ZeroMQ messaging, security-event
-logging, and a real-time dashboard**.
+logging, and a real-time dashboard**
 
 ## 1. Project Overview
 
